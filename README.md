@@ -10,7 +10,7 @@ Bu proje, bebeklerin uyku sırasında yaşayabileceği kusma (spit-up) durumlar�
 
 ## 📊 Eğitim Başarısı
 Modelin eğitim sürecindeki mAP ve Loss değerleri aşağıdadır:
-![Model Metrics](results_summary.png)
+![Model Metrics](./results.png)
 
 ## 🛠️ Nasıl Çalıştırılır?
 1. Depoyu klonlayın: `git clone https://github.com/kullaniciadi/repo-adi.git`
